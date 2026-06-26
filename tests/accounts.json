@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Узбекистан",
+    "login": "1443535679",
+    "password": "tyednss6"
+  },
+  {
+    "name": "Бангладеш",
+    "login": "1443544787",
+    "password": "sp7bze5x"
+  },
+  {
+    "name": "Россия",
+    "login": "1443547385",
+    "password": "e7fzs9hh"
+  },
+  {
+    "name": "Cote D'ivoire",
+    "login": "1443549043",
+    "password": "bnwdvdsd"
+  },
+  {
+    "name": "Burkina Faso",
+    "login": "1443554141",
+    "password": "8a8hszbt"
+  },
+  {
+    "name": "Ethiopia",
+    "login": "1565395423",
+    "password": "ksam36Wd"
+  },
+  {
+    "name": "Marocco",
+    "login": "1443566195",
+    "password": "cu5avm7u"
+  },
+  {
+    "name": "Египет",
+    "login": "1443571275",
+    "password": "ab7cdyd7"
+  },
+  {
+    "name": "Иран (IRR)",
+    "login": "1443575533",
+    "password": "k5wn8kch"
+  },
+  {
+    "name": "Иран (IRT)",
+    "login": "1443574283",
+    "password": "az3fcba2"
+  },
+  {
+    "name": "Сомали (SOS)",
+    "login": "1443577213",
+    "password": "bvataa49"
+  },
+  {
+    "name": "Сомали (USD)",
+    "login": "1443578661",
+    "password": "k3z87kfz"
+  },
+  {
+    "name": "Алжир",
+    "login": "1443580347",
+    "password": "48wvseab"
+  }
+]
